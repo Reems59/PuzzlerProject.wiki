@@ -26,6 +26,8 @@ To develop the apps, I begin to draw some sketches. Sketches are really importan
 
 This makes even more sense for messages in the app.
 
+![](https://github.com/Reems59/PuzzlerProject/blob/master/wiki/images/sketch2.jpg)
+
 During your development, don't forget users testing !! after each parts of development, it's good to have a feedback of users to modify design or gameplay. The first goal (I think for you but sure for me) is the user apprecition when he play and when he finish. So sequencly, testing your apps can redirect you developpement and sometime you don't anticipate their reactions when you are focus and have your own view.
 
 For me for example, I changed the speed of translation when you enter on the dungeon and the level of sounds. 
