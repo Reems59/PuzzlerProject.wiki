@@ -22,6 +22,7 @@ And when the player wins, he is teleported out of the dungeon and a restart mess
 
 To develop the apps, I begin to draw some sketches. Sketches are really important to create a good VR experience. You can visualise how the environnement is look like and what kind of objects (shapes, colors, etc..) you need to immersive correctly the player.
 
+![](https://github.com/Reems59/PuzzlerProject/blob/master/wiki/images/sketch1.jpg)
 
 This makes even more sense for messages in the app.
 
