@@ -1,6 +1,6 @@
 As part of Term 2 of the Udacity VR Developer Nanodegree, we have to present the differents iterations of the Puzzler Project. This part of the course allow to show the process to build an app, give some good tips learnt in my course and share my work with you. 
 
-[![IMAGE ALT TEXT](https://github.com/Reems59/PuzzlerProject/blob/master/wiki/images/screen1.jpg)](https://www.youtube.com/watch?v=pJ7H3NticmY&feature=youtu.be "Video Title")
+[![IMAGE ALT TEXT](https://github.com/Reems59/PuzzlerProject/blob/master/wiki/images/screenVideo.jpg)](https://www.youtube.com/watch?v=pJ7H3NticmY&feature=youtu.be "Puzzle")
 
 
 Puzzler is a VR apps for Android Phone. The user is immersed on a medieval world. 
