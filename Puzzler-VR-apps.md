@@ -1,3 +1,4 @@
+* Introduction 
 As part of Term 2 of the Udacity VR Developer Nanodegree, we have to present the differents iterations of the Puzzler Project. This part of the course allow to show the process to build an app, give some good tips learnt in my course and share my work with you. (click on the image below to watch the video)
 
 [![IMAGE ALT TEXT](https://github.com/Reems59/PuzzlerProject/blob/master/wiki/images/screenVideo.jpg)](https://www.youtube.com/watch?v=pJ7H3NticmY&feature=youtu.be "Puzzle")
