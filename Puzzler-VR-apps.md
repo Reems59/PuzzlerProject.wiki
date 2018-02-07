@@ -1,4 +1,4 @@
-* Introduction 
+# 1 Introduction 
 As part of Term 2 of the Udacity VR Developer Nanodegree, we have to present the differents iterations of the Puzzler Project. This part of the course allow to show the process to build an app, give some good tips learnt in my course and share my work with you. (click on the image below to watch the video)
 
 [![IMAGE ALT TEXT](https://github.com/Reems59/PuzzlerProject/blob/master/wiki/images/screenVideo.jpg)](https://www.youtube.com/watch?v=pJ7H3NticmY&feature=youtu.be "Puzzle")
@@ -18,7 +18,7 @@ A Start message intoduce the player before enter on the dungeon.
 And when the player wins, he is teleported out of the dungeon and a restart message appear.
 
 
-Design process
+#1 Design process
 
 To develop the apps, I begin to draw some sketches. Sketches are really important to create a good VR experience. You can visualise how the environnement is look like and what kind of objects (shapes, colors, etc..) you need to immersive correctly the player.
 
@@ -30,5 +30,6 @@ During your development, don't forget users testing !! after each parts of devel
 For me for example, I changed the speed of translation when you enter on the dungeon and the level of sounds. 
 I used the iTween Plugin for mouvement animation.
 
+#1 Conclusion
 To conclure, it was a good experience to build step by step the app. I must focus of the simuled sickness, optimize sound, particle system to the fire. All of this is to have a good immersive VR game. 
 
