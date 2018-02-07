@@ -12,6 +12,8 @@ When the game started, the player enter on a dungeon and see in front of him, or
 
 A Start message intoduce the player before enter on the dungeon.
 
+![](https://github.com/Reems59/PuzzlerProject/blob/master/wiki/images/screen3.jpg)
+
 And when the player wins, he is teleported out of the dungeon and a restart message appear.
 
 
