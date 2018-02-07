@@ -1,5 +1,5 @@
 #  Introduction 
-As part of Term 2 of the Udacity VR Developer Nanodegree, we have to present the differents iterations of the Puzzler Project. This part of the course allow to show the process to build an app, give some good tips learnt in my course and share my work with you. (click on the image below to watch the video)
+As part of Term 2 of the Udacity VR Developer Nanodegree, we have to present the differents iterations of the Puzzler Project. This part of the course allow to show the process to build an app, give some good tips learnt in my course and share my work with you. I apprecied develop it, create the environment with fun particule system and it's fun to build the dungeon. It took me about 2 hours without count the time of user testing.   (click on the image below to watch the video)
 
 [![IMAGE ALT TEXT](https://github.com/Reems59/PuzzlerProject/blob/master/wiki/images/screenVideo.jpg)](https://www.youtube.com/watch?v=pJ7H3NticmY&feature=youtu.be "Puzzle")
 
@@ -26,7 +26,8 @@ This makes even more sense for messages in the app.
 
 During your development, don't forget users testing !! after each parts of development, it's good to have a feedback of users to modify design or gameplay. The first goal (I think for you but sure for me) is the user apprecition when he play and when he finish. So sequencly, testing your apps can redirect you developpement and sometime you don't anticipate their reactions when you are focus and have your own view.
 
-For me for example, I changed the speed of translation when you enter on the dungeon and the level of sounds. 
+For me for example, I changed the speed of translation when you enter on the dungeon and the level of sounds. My work colleague was my beta tester and at the end, tree colleges with my CTO test the final version. They had good feeling, they want to see more haha! they want to have more freedom for the VR movments like change direction, go to see lamps or barrels. May be later!  
+Now, it your time to test it ;) 
 I used the iTween Plugin for mouvement animation.
 
 # Conclusion
