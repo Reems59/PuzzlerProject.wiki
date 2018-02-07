@@ -8,15 +8,12 @@ Puzzler is a VR apps for Android Phone. The user is immersed on a medieval world
 
 ![](https://github.com/Reems59/PuzzlerProject/blob/master/wiki/images/screen2.jpg?raw=true)
 
+![](https://github.com/Reems59/PuzzlerProject/blob/master/wiki/images/screen3.jpg)
 
 When the game started, the player enter on a dungeon and see in front of him, orbs light sequencely with a random pattern. With the cursor on the middle of the screen, He must try repoduce the pattern by pointing orbs in the good order with the cursor to win the game. If he fail, a sound effect alert him and the pattern is represented. 
 
 A Start message intoduce the player before enter on the dungeon.
-
-![](https://github.com/Reems59/PuzzlerProject/blob/master/wiki/images/screen3.jpg)
-
 And when the player wins, he is teleported out of the dungeon and a restart message appear.
-
 
 # Design process
 
