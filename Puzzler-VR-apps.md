@@ -12,7 +12,7 @@ Puzzler is a VR apps for Android Phone. The user is immersed on a medieval world
 When the game started, the player enter on a dungeon and see in front of him, orbs light sequencely with a random pattern. With the cursor on the middle of the screen, He must try repoduce the pattern by pointing orbs in the good order with the cursor to win the game. If he fail, a sound effect alert him and the pattern is represented. 
 
 A Start message intoduce the player before enter on the dungeon.
-And when the player wins, he is teleported out of the dungeon and a restart message appear.
+And when the player win, he is teleported out of the dungeon and a restart message appear.
 
 # Design process
 
@@ -28,8 +28,8 @@ During your development, don't forget users testing !! after each parts of devel
 
 For me for example, I changed the speed of translation when you enter on the dungeon and the level of sounds. It's because tester return me this problems of simulated sickness and the sound is too loud. My work colleague was my beta tester and at the end, tree colleges with my CTO test the final version. They had good feeling, they want to see more haha! they want to have more freedom for the VR movments like change direction, go to see lamps or barrels. They imagine more animation and elements outside the dungeon. May be later!  
 Now, it your time to test it ;) 
-I used the iTween Plugin for mouvement animation.
+I used the iTween Plugin for mouvement animation. I big part is on the assets of the nano degree course. 
 
 # Conclusion
-To conclure, it was a good experience to build step by step the app. I must focus of the simuled sickness, optimize sound, particle system to the fire. All of this is to have a good immersive VR game. 
+To conclure, it was a good experience to build step by step the app. I must focus of the simuled sickness, optimize sound, particle system to the fire. All of this is to have a good immersive VR game. I think beginners can test it and if you want, share your comments and ideas :)
 
