@@ -12,7 +12,7 @@ Puzzler is a VR apps for Android Phone. The user is immersed on a medieval world
 ![](https://github.com/Reems59/PuzzlerProject/blob/master/wiki/images/screen1.jpg)
 ![](https://github.com/Reems59/PuzzlerProject/blob/master/wiki/images/screen2.jpg?raw=true)
 
-When the game started, the player enter on a dungeon and see in front of him, orbs light sequencely with a random pattern. With the cursor on the middle of the screen, He must try repoduce the pattern by pointing orbs in the good order with the cursor to win the game. If he fail, a sound effect alert him and the pattern is represented. 
+When the game started, the player enter on a dungeon and see in front of him, orbs light sequencely with a random pattern. With the cursor on the middle of the screen, He must try repoduce the pattern by pointing orbs in the good order with the cursor to win the game. If he fail, a sound effect alert him and the pattern is represented. With playing my game, you work your memory. With playing my game, you work your visual memory. I think we always need ;)
 
 A Start message intoduce the player before enter on the dungeon.
 And when the player win, he is teleported out of the dungeon and a restart message appear.
@@ -30,7 +30,7 @@ This makes even more sense for messages in the app.
 # User testing
 During your development, don't forget users testing !! after each parts of development, it's good to have a feedback of users to modify design or gameplay. The first goal (I think for you but sure for me) is the user apprecition when he play and when he finish. So sequencly, testing your apps can redirect you developpement and sometime you don't anticipate their reactions when you are focus and have your own view.
 
-For me for example, I changed the speed of translation when you enter on the dungeon and the level of sounds. It's because tester return me this problems of simulated sickness and the sound is too loud. My work colleague was my beta tester and at the end, tree colleges with my CTO test the final version. They had good feeling, they want to see more haha! they want to have more freedom for the VR movments like change direction, go to see lamps or barrels. They imagine more animation and elements outside the dungeon. May be later!  
+For me for example, first, I changed the speed of translation when you enter on the dungeon. It's because tester return me this problems of simulated sickness. After resolved this problem, he felt the level of sounds is too loud. I decreased the sound by dividing it by two. The third problem was the ambiance and freedom mouvement. In the dungeon, there was too much shadows so I added two lamps, one each side. My work colleague was my beta tester and at the end, tree colleges with my CTO test the final version. They had good feeling, they want to see more haha! they want to have more freedom for the VR movments like change direction, go to see lamps or barrels. They imagine more animation and elements outside the dungeon. May be later!  
 Now, it your time to test it ;) 
 I used the iTween Plugin for mouvement animation. I big part is on the assets of the nano degree course. 
 
