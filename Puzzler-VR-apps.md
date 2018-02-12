@@ -6,7 +6,7 @@ As part of Term 2 of the Udacity VR Developer Nanodegree, we have to present the
 # The intented audience
 This part of the the Udacity VR Developer Nanodegree course allow to show the process to build an app, give some good tips learnt in my course and share my work with you. Beginners or advanced persona can follow my project. Personnaly, I do this job to feed my portfolio, take good time to learn the VR mobile, show my work with collegues and friends of my previous school.
 
-# Puzzle apps 
+# Puzzle application
 Puzzler is a VR apps for Android Phone. The user is immersed on a medieval world. 
 
 ![](https://github.com/Reems59/PuzzlerProject/blob/master/wiki/images/screen1.jpg)
