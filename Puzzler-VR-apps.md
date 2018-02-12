@@ -1,8 +1,10 @@
 #  Introduction 
-As part of Term 2 of the Udacity VR Developer Nanodegree, we have to present the differents iterations of the Puzzler Project. This part of the course allow to show the process to build an app, give some good tips learnt in my course and share my work with you (beginners or advanced persona). I apprecied develop it, create the environment with fun particule system and it's fun to build the dungeon. It took me about 2 hours without count the time of user testing.   (click on the image below to watch the video)
+As part of Term 2 of the Udacity VR Developer Nanodegree, we have to present the differents iterations of the Puzzler Project. I apprecied develop it, create the environment with fun particule system and it's fun to build the dungeon. It took me about 2 hours without count the time of user testing.   (click on the image below to watch the video)
 
 [![IMAGE ALT TEXT](https://github.com/Reems59/PuzzlerProject/blob/master/wiki/images/screenVideo.jpg)](https://www.youtube.com/watch?v=pJ7H3NticmY&feature=youtu.be "Puzzle")
 
+# The intented audience
+This part of the the Udacity VR Developer Nanodegree course allow to show the process to build an app, give some good tips learnt in my course and share my work with you. Beginners or advanced persona can follow my project. Personnaly, I do this job to feed my portfolio, take good time to learn the VR mobile, show my work with collegues and friends of my previous school.
 
 Puzzler is a VR apps for Android Phone. The user is immersed on a medieval world. 
 
