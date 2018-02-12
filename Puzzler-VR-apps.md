@@ -27,6 +27,7 @@ This makes even more sense for messages in the app.
 
 ![](https://github.com/Reems59/PuzzlerProject/blob/master/wiki/images/sketch2.jpg)
 
+# User testing
 During your development, don't forget users testing !! after each parts of development, it's good to have a feedback of users to modify design or gameplay. The first goal (I think for you but sure for me) is the user apprecition when he play and when he finish. So sequencly, testing your apps can redirect you developpement and sometime you don't anticipate their reactions when you are focus and have your own view.
 
 For me for example, I changed the speed of translation when you enter on the dungeon and the level of sounds. It's because tester return me this problems of simulated sickness and the sound is too loud. My work colleague was my beta tester and at the end, tree colleges with my CTO test the final version. They had good feeling, they want to see more haha! they want to have more freedom for the VR movments like change direction, go to see lamps or barrels. They imagine more animation and elements outside the dungeon. May be later!  
