@@ -4,7 +4,7 @@ As part of Term 2 of the Udacity VR Developer Nanodegree, we have to present the
 [![IMAGE ALT TEXT](https://github.com/Reems59/PuzzlerProject/blob/master/wiki/images/screenVideo.jpg)](https://www.youtube.com/watch?v=pJ7H3NticmY&feature=youtu.be "Puzzle")
 
 # The intented audience
-This part of the the Udacity VR Developer Nanodegree course allow to show the process to build an app, give some good tips learnt in my course and share my work with you. Beginners or advanced persona can follow my project. Personnaly, I do this job to feed my portfolio, take good time to learn the VR mobile, show my work with collegues and friends of my previous school. But the persona who developing for is a 25 years old man who have an experience of VR applications (more on VIVE headset than Carboard device). He's a junior developer and his first passions are videos games, soccer and socials network.
+This part of the the Udacity VR Developer Nanodegree course allow to show the process to build an app, give some good tips learnt in my course and share my work with you. Beginners or advanced persona can follow my project. Personnaly, I do this job to feed my portfolio, take good time to learn the VR mobile, show my work with collegues and friends of my previous school. But the persona who developing for is a 25 years old man who have an experience of VR applications (more on VIVE headset than Carboard device). He's a junior developer and his first passions are videos games, soccer and socials network. When he came to see me on this work, he really wanted to test it so it's my tester too.
 
 # Puzzle application
 Puzzler is a VR apps for Android Phone. The user is immersed on a medieval world. 
